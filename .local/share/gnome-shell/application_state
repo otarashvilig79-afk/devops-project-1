@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="firefox_firefox.desktop" score="25253.25" last-seen="1773150611"/>
-    <application id="org.gnome.Terminal.desktop" score="15817" last-seen="1773150614"/>
-    <application id="org.gnome.Settings.desktop" score="2" last-seen="1772811391"/>
-    <application id="update-manager.desktop" score="1.5" last-seen="1772808478"/>
+    <application id="firefox_firefox.desktop" score="13064.125" last-seen="1773159679"/>
+    <application id="org.gnome.Terminal.desktop" score="8423" last-seen="1773159704"/>
+    <application id="org.gnome.Settings.desktop" score="1" last-seen="1772811391"/>
+    <application id="update-manager.desktop" score="0.75" last-seen="1772808478"/>
   </context>
 </application-state>
